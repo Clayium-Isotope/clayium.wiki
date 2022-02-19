@@ -1,5 +1,4 @@
 * [はじめに](Introduction)
-* [目次](Contents)
 * [変更ログ](Changelog)
 * [全体観](Overview)
 * [コンフィグ](Configuration)
