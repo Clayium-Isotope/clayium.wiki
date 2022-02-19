@@ -5,41 +5,40 @@
 このTierのPrefix: (なし) / (なし) / (なし)
 
 このTierの機械:
-* [Clay Work Table]( Machine#clay-work-table--粘土作業台 )
-* [Clay Crafting Board]( Machine#clay-work-table--粘土作業板 )
+* [Clay Work Table][$ClayWorkTable]
+* [Clay Crafting Board][$ClayCraftingBoard]
 
 
 ## Tier 1
 このTierのPrefix: `Clay` / `clay` / `粘土`
 
 このTierの機械:
-* Raw Clay Machine Hull
-* Clay Machine Hull
-* Clay Milling Machine (**オリジナル**ではElemental Milling Machine)
-* Clay Bending Machine
-* Clay Wire Drawing Machine
-* Clay Pipe Drawing Machine
-* Clay Cutting Machine
-* Clay Lathe
-* Clay Cobblestone Generator
-* Clay Water Wheel
+* Clay [Machine Hull][$MachineHull]
+* Clay [Milling Machine][$MillingMachine] (**オリジナル**ではElemental Milling Machine)
+* Clay [Bending Machine][$BendingMachine]
+* Clay [Wire Drawing Machine][$WireDrawingMachine]
+* Clay [Pipe Drawing Machine][$PipeDrawingMachine]
+* Clay [Cutting Machine][$CuttingMachine]
+* Clay [Lathe][$Lathe]
+* Clay [Cobblestone Generator][$CobblestoneGenerator]
+* Clay [Water Wheel][$WaterWheel]
 
 
 ## Tier 2
 このTierのPrefix: `Dense Clay` / `dense_clay` / `高密度粘土`
 
 このTierの機械:
-* Dense Clay Bending Machine
-* Dense Clay Wire Drawing Machine
-* Dense Clay Pipe Drawing Machine
-* Dense Clay Cutting Machine
-* Dense Clay Lathe
-* Dense Clay Cobblestone Generator
+* Dense Clay [Bending Machine][$BendingMachine]
+* Dense Clay [Wire Drawing Machine][$WireDrawingMachine]
+* Dense Clay [Pipe Drawing Machine][$PipeDrawingMachine]
+* Dense Clay [Cutting Machine][$CuttingMachine]
+* Dense Clay [Lathe][$Lathe]
+* Dense Clay [Cobblestone Generator][$CobblestoneGenerator]
 * Dense Clay Condenser
 * Dense Clay Grinder
 * Dense Clay Decomposer
-* Dense Clay Water Wheel
-* Dense Clay Machine Hull
+* Dense Clay [Water Wheel][$WaterWheel]
+* Dense Clay [Machine Hull][$MachineHull]
 
 
 ## Tier 3
@@ -47,20 +46,20 @@
 
 このTierの機械:
 * Energetic Clay Condenser Mk I
-* Simple Bending Machine
-* Simple Wire Drawing Machine
-* Simple Pipe Drawing Machine
-* Simple Cutting Machine
-* Simple Lathe
-* Simple Cobblestone Generator
+* Simple [Bending Machine][$BendingMachine]
+* Simple [Wire Drawing Machine][$WireDrawingMachine]
+* Simple [Pipe Drawing Machine][$PipeDrawingMachine]
+* Simple [Cutting Machine][$CuttingMachine]
+* Simple [Lathe][$Lathe]
+* Simple [Cobblestone Generator][$CobblestoneGenerator]
 * Simple Condenser
 * Simple Grinder
 * Simple Decomposer
-* Simple Milling Machine
+* Simple [Milling Machine][$MillingMachine]
 * Simple Assembler
 * Simple Inscriber
 * Simple Centrifuge
-* Simple Machine Hull
+* Simple [Machine Hull][$MachineHull]
 
 
 ## Tier 4
@@ -68,16 +67,16 @@
 
 このTierの機械:
 * Energetic Clay Condenser Mk II
-* Basic Bending Machine
-* Basic Wire Drawing Machine
-* Basic Pipe Drawing Machine
-* Basic Cutting Machine
-* Basic Lathe
-* Basic Cobblestone Generator
+* Basic [Bending Machine][$BendingMachine]
+* Basic [Wire Drawing Machine][$WireDrawingMachine]
+* Basic [Pipe Drawing Machine][$PipeDrawingMachine]
+* Basic [Cutting Machine][$CuttingMachine]
+* Basic [Lathe][$Lathe]
+* Basic [Cobblestone Generator][$CobblestoneGenerator]
 * Basic Condenser
 * Basic Grinder
 * Basic Decomposer
-* Basic Milling Machine
+* Basic [Milling Machine][$MillingMachine]
 * Basic Assembler
 * Basic Inscriber
 * Basic Centrifuge
@@ -86,7 +85,7 @@
 * Basic Multitrack Buffer
 * Basic Chemical Reactor
 * Basic Salt Extractor
-* Basic Machine Hull
+* Basic [Machine Hull][$MachineHull]
 * Basic Fluid Buffer
 * CE-RF Converter
 
@@ -95,8 +94,8 @@
 このTierのPrefix: `Advanced` / `advanced` / `発展`
 
 このTierの機械:
-* Advanced Bending Machine
-* Advanced Cobblestone Generator
+* Advanced [Bending Machine][$BendingMachine]
+* Advanced [Cobblestone Generator][$CobblestoneGenerator]
 * Advanced Condenser
 * Advanced Grinder
 * Advanced Centrifuge
@@ -111,7 +110,7 @@
 * Clay Interface
 * Redstone Interface
 * Auto Crafter
-* Advanced Machine Hull
+* Advanced [Machine Hull][$MachineHull]
 * Advanced Fluid Buffer
 * Fluid Transfer Machine
 * Advanced CE-RF Converter
@@ -121,9 +120,9 @@
 このTierのPrefix: `Precision` / `precision` / `精密`
 
 このTierの機械:
-* AZ91D Alloy Hull
-* Precision Bending Machine
-* Precision Cobblestone Generator
+* AZ91D Alloy [Hull][$MachineHull]
+* Precision [Bending Machine][$BendingMachine]
+* Precision [Cobblestone Generator][$CobblestoneGenerator]
 * Precision Grinder
 * Precision Assembler
 * Precision Centrifuge
@@ -143,8 +142,8 @@
 * Block Breaker
 * Activator
 * 3x3 Chunk Loader
-* ZK60A Alloy Hull
-* Precision Machine Hull
+* ZK60A Alloy [Hull][$MachineHull]
+* Precision [Machine Hull][$MachineHull]
 * Storage Container
 * (Storage Container + Clay Core)
 * Precision Fluid Buffer
@@ -155,8 +154,8 @@
 このTierのPrefix: `Clay Steel` / `clay_steel` / `粘土鋼`
 
 このTierの機械:
-* Clay Steel Bending Machine
-* Clay Steel Cobblestone Generator
+* Clay Steel [Bending Machine][$BendingMachine]
+* Clay Steel [Cobblestone Generator][$CobblestoneGenerator]
 * Clay Steel Smelter
 * Clay Steel Buffer
 * Clay Steel Multitrack Buffer
@@ -175,7 +174,7 @@
 * Area Item Collector
 * Blue Clay Laser
 * Laser Reflector
-* Clay Steel Machine Hull
+* Clay Steel [Machine Hull][$MachineHull]
 * Clay Steel Fluid Buffer
 * Clay Steel CE-RF Converter
 
@@ -201,7 +200,7 @@
 * Area Miner
 * Area Activator
 * Green Clay Laser
-* Clayium Machine Hull
+* Clayium [Machine Hull][$MachineHull]
 * Clayium Fluid Buffer
 * Clayium CE-RF Converter
 
@@ -210,7 +209,7 @@
 このTierのPrefix: `Ultimate` / `ultimate` / `究極`
 
 このTierの機械:
-* Ultimate Bending Machine
+* Ultimate [Bending Machine][$BendingMachine]
 * Ultimate Smelter
 * Ultimate Buffer
 * Ultimate Multitrack Buffer
@@ -226,10 +225,9 @@
 * CA Injector
 * Advanced Area Miner
 * Red Clay Laser
-* Ultimate Machine Hull
+* Ultimate [Machine Hull][$MachineHull]
 * Ultimate Fluid Buffer
 * Ultimate CE-RF Converter
-
 
 
 ## Tier 10
@@ -252,7 +250,7 @@
 * CA Reactor Core Mk I
 * Area Replacer
 * White Clay Laser
-* Antimatter Machine Hull
+* Antimatter [Machine Hull][$MachineHull]
 * Antimatter Resonator
 * Antimatter Overclocker
 * Antimatter Energy Storage Upgrade
@@ -287,7 +285,7 @@
 * CA Reactor Hull Rank 3
 * CA Reactor Hull Rank 4
 * CA Reactor Hull Rank 5
-* Pure Antimatter Machine Hull
+* Pure Antimatter [Machine Hull][$MachineHull]
 * Pure Antimatter Resonator
 * Pure Antimatter Overclocker
 * Pure Antimatter Energy Storage Upgrade
@@ -317,7 +315,7 @@
 * CA Reactor Hull Rank 7
 * CA Reactor Hull Rank 8
 * CA Reactor Hull Rank 9
-* OEC Machine Hull
+* OEC [Machine Hull][$MachineHull]
 * OEC Resonator
 * OEC Overclocker
 * OEC Energy Storage Upgrade
@@ -343,10 +341,23 @@
 * PAN Adapter Mk IV
 * PAN Duplicator Rank 10
 * CA Reactor Hull Rank 10
-* OPA Machine Hull
+* OPA [Machine Hull][$MachineHull]
 * OPA Resonator
 * OPA Overclocker
 * OPA Energy Storage Upgrade
 * CA Reactor Coil Mk IV
 * OPA Fluid Buffer
 * OPA CE-RF Converter
+
+
+[$ClayWorkTable]: https://github.com/t5ugu/clayium/wiki/Machine#clay-work-table--粘土作業台
+[$ClayCraftingBoard]: https://github.com/t5ugu/clayium/wiki/Machine#clay-work-table--粘土作業板
+[$MachineHull]: https://github.com/t5ugu/clayium/wiki/Machine#machine-hull--マシン筐体
+[$MillingMachine]: https://github.com/t5ugu/clayium/wiki/Machine#milling-machine--フライス盤
+[$BendingMachine]: https://github.com/t5ugu/clayium/wiki/Machine#bending-machine--プレート作成機
+[$WireDrawingMachine]: https://github.com/t5ugu/clayium/wiki/Machine#wire-drawing-machine--ワイヤー圧延機
+[$PipeDrawingMachine]: https://github.com/t5ugu/clayium/wiki/Machine#pipe-drawing-machine--パイプ圧延機
+[$CuttingMachine]: https://github.com/t5ugu/clayium/wiki/Machine#cutting-machine--切断機
+[$Lathe]: https://github.com/t5ugu/clayium/wiki/Machine#lathe--旋盤
+[$CobblestoneGenerator]: https://github.com/t5ugu/clayium/wiki/Machine#cobblestone-generator--丸石製造機
+[$WaterWheel]: https://github.com/t5ugu/clayium/wiki/Machine#water-wheel--水車
