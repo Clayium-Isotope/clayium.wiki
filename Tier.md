@@ -5,12 +5,12 @@
 このTierのPrefix: (なし) / (なし) / (なし)
 
 このTierの機械:
-* Clay Work Table
-* Clay Crafting Board
+* [Clay Work Table]( Machine#clay-work-table--粘土作業台 )
+* [Clay Crafting Board]( Machine#clay-work-table--粘土作業板 )
 
 
 ## Tier 1
-このTierのPrefix: `Clay ` / `clay_` / `粘土`
+このTierのPrefix: `Clay` / `clay` / `粘土`
 
 このTierの機械:
 * Raw Clay Machine Hull
@@ -26,7 +26,7 @@
 
 
 ## Tier 2
-このTierのPrefix: `Dense Clay ` / `dense_clay_` / `高密度粘土`
+このTierのPrefix: `Dense Clay` / `dense_clay` / `高密度粘土`
 
 このTierの機械:
 * Dense Clay Bending Machine
@@ -43,7 +43,7 @@
 
 
 ## Tier 3
-このTierのPrefix: `Simple ` / `simple_` / `簡易`
+このTierのPrefix: `Simple` / `simple` / `簡易`
 
 このTierの機械:
 * Energetic Clay Condenser Mk I
@@ -64,7 +64,7 @@
 
 
 ## Tier 4
-このTierのPrefix: `Basic ` / `basic` / `基本`
+このTierのPrefix: `Basic` / `basic` / `基本` or (なし)
 
 このTierの機械:
 * Energetic Clay Condenser Mk II
@@ -92,7 +92,7 @@
 
 
 ## Tier 5
-このTierのPrefix: `Advanced` / `advanced_` / `発展`
+このTierのPrefix: `Advanced` / `advanced` / `発展`
 
 このTierの機械:
 * Advanced Bending Machine
@@ -118,7 +118,7 @@
 
 
 ## Tier 6
-このTierのPrefix: `Precision` / `precision_` / `精密`
+このTierのPrefix: `Precision` / `precision` / `精密`
 
 このTierの機械:
 * AZ91D Alloy Hull
@@ -152,7 +152,7 @@
 
 
 ## Tier 7
-このTierのPrefix: `Clay Steel ` / `clay_steel_` / `粘土鋼`
+このTierのPrefix: `Clay Steel` / `clay_steel` / `粘土鋼`
 
 このTierの機械:
 * Clay Steel Bending Machine
@@ -181,7 +181,7 @@
 
 
 ## Tier 8
-このTierのPrefix: `Clayium ` / `clayium_` / `クレイウム`
+このTierのPrefix: `Clayium` / `clayium` / `クレイウム`
 
 このTierの機械:
 * Clayium Smelter
@@ -207,7 +207,7 @@
 
 
 ## Tier 9
-このTierのPrefix: `Ultimate ` / `ultimate_` / `究極`
+このTierのPrefix: `Ultimate` / `ultimate` / `究極`
 
 このTierの機械:
 * Ultimate Bending Machine
@@ -233,7 +233,7 @@
 
 
 ## Tier 10
-このTierのPrefix: `Antimatter ` / `antimatter_` / `反物質`
+このTierのPrefix: `Antimatter` / `antimatter` / `反物質`
 
 このTierの機械:
 * Antimatter Condenser
@@ -262,7 +262,7 @@
 
 
 ## Tier 11
-このTierのPrefix: `Pure Antimatter ` / `pure_antimatter_` / `純反物質`
+このTierのPrefix: `Pure Antimatter` / `pure_antimatter` / `純反物質`
 
 このTierの機械:
 * Pure Antimatter Buffer
@@ -297,7 +297,7 @@
 
 
 ## Tier 12
-このTierのPrefix: `OEC ` / `oec_` / `OEC `
+このTierのPrefix: `OEC` / `oec` / `OEC `
 
 このTierの機械:
 * OEC Buffer
@@ -327,7 +327,7 @@
 
 
 ## Tier 13
-このTierのPrefix: `OPA ` / `opa_` / `OPA `
+このTierのPrefix: `OPA` / `opa` / `OPA `
 
 このTierの機械:
 * OPA Buffer
