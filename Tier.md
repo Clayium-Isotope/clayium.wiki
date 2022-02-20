@@ -79,7 +79,7 @@
 * Basic [Milling Machine][$MillingMachine]
 * Basic [Assembler][$Assembler]
 * Basic [Inscriber][$Inscriber]
-* Basic Centrifuge
+* Basic [Centrifuge][$Centrifuge]
 * Basic Smelter
 * Basic Buffer
 * Basic Multitrack Buffer
@@ -98,7 +98,7 @@
 * Advanced [Cobblestone Generator][$CobblestoneGenerator]
 * Advanced [Condenser][$Condenser]
 * Advanced [Grinder][$Grinder]
-* Advanced Centrifuge
+* Advanced [Centrifuge][$Centrifuge]
 * Advanced Smelter
 * Advanced Buffer
 * Advanced Multitrack Buffer
@@ -125,7 +125,7 @@
 * Precision [Cobblestone Generator][$CobblestoneGenerator]
 * Precision [Grinder][$Grinder]
 * Precision [Assembler][$Assembler]
-* Precision Centrifuge
+* Precision [Centrifuge][$Centrifuge]
 * Precision Smelter
 * Precision Buffer
 * Precision Multitrack Buffer
