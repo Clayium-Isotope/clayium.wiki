@@ -1,19 +1,22 @@
 Registry Nameの `{PREFIX}` は、[Tier](Tier)項の各「このTierのPrefix」の2番目が入ります。
 
+**オリジナル**では、`tile.block{Unlocalized Name}.name`でTranslation Keyが、  
+**リメイク**では、`tile.{Unlocalized Name}.name`でTranslation Keyが取得できます。
+
 ***
 
 ## Tier 0 ~
 ### Clay Work Table / 粘土作業台
-|               | Registry Name             | Meta   |
-| ------------- | ------------------------- | ------ |
-| **オリジナル** | `clayium:clayworktable`   | 未使用 |
-| **リメイク**   | `clayium:clay_work_table` | 未使用 |
+|               | Registry Name             | Meta   | Unlocalized Name |
+| ------------- | ------------------------- | ------ | ---------------- |
+| **オリジナル** | `clayium:clayworktable`   | 未使用 | ClayWorkTable
+| **リメイク**   | `clayium:clay_work_table` | 未使用 | clay_work_table
 
 
 Tooltips:  
- | Shift Upped     | Shift Downed   |
- | --------------- | -------------- |
- | 工業化への第一歩 | 工業化への第一歩 |
+ | Shift Upped     | Shift Downed |
+ | --------------- | ------------ |
+ | 工業化への第一歩 | (同文)        |
 
 
 ### Clay Crafting Board / 粘土作業板
@@ -27,6 +30,7 @@ Tooltips:
  | -------------------------------------------- | ------------------------------------------------------- |
  | ちょっと便利な作業台<br>--詳細は**Shift**キー-- | ちょっと便利な作業台<br>クラフト時隣接チェストにアクセス可能 |
 
+
 ***
 
 ## Tier 1 ~
@@ -34,7 +38,13 @@ Tooltips:
 |               | Registry Name                   | Meta   |
 | ------------- | ------------------------------- | ------ |
 | **オリジナル** | `clayium:machinehull`           | 0 ~ 12 |
-| **リメイク**   | `clayium:{PREFIX}_machine_hull` | Unused |
+| **リメイク**   | `clayium:{PREFIX}_machine_hull` | 未使用 |
+
+その他、AZ91DおよびZK60Aのものもあります。
+|               | Registry Name                                              | Meta   |
+| ------------- | ---------------------------------------------------------- | ------ |
+| **オリジナル** | AZ91D: `clayium:az91dhull`<br>ZK60A: `clayium:zk60ahull`   | 未使用 |
+| **リメイク**   | AZ91D: `clayium:az91d_hull`<br>ZK60A: `clayium:zk60a_hull` | 未使用 |
 
 
 ### Milling Machine / フライス盤
@@ -46,9 +56,9 @@ Tooltips:
 | **リメイク**   | `clayium:{PREFIX}_milling_machine` | 未使用 |
 
 Tooltips:  
- | Tier | Shift Upped | Shift Downed |
- | ---- | ----------- | ------------ |
- | 1    | 初めての回路 | 初めての回路  |
+ |        | Shift Upped | Shift Downed |
+ | ------ | ----------- | ------------ |
+ | Tier 1 | 初めての回路 | (同文)        |
 
 
 ### Bending Machine / プレート作成機
@@ -58,9 +68,9 @@ Tooltips:
 | **リメイク**   | `clayium:{PREFIX}_bending_machine` | 未使用 |
 
 Tooltips:  
- | Tier | Shift Upped | Shift Downed |
- | ---- | ----------- | ------------ |
- | 1    | 初めての機械 | 初めての機械  |
+ |        | Shift Upped | Shift Downed |
+ | ------ | ----------- | ------------ |
+ | Tier 1 | 初めての機械 | (同文)       |
 
 
 ### Wire Drawing Machine / ワイヤー圧延機
@@ -103,3 +113,85 @@ Tooltips:
 | ------------- | ------------------------------ | ------ |
 | **オリジナル** | `clayium:{PREFIX}waterwheel`   | 未使用 |
 | **リメイク**   | `clayium:{PREFIX}_water_wheel` | 未使用 |
+
+Tooltips:  
+ | Shift Upped                                                      | Shift Downed |
+ | ---------------------------------------------------------------- | ------------ |
+ | 隣接する Tier 2, 3 機械にエネルギーを送る<br>--詳細は**Shift**キー-- | 隣接する Tier 2, 3 機械にエネルギーを送る<br>周囲 3x3x3 にある水流の数により<br>発生するエネルギーの強度が決まる |
+
+
+***
+
+
+## Tier 2 ~
+### Condenser / コンデンサー
+|               | Registry Name                | Meta   |
+| ------------- | ---------------------------- | ------ |
+| **オリジナル** | `clayium:{PREFIX}condenser`  | 未使用 |
+| **リメイク**   | `clayium:{PREFIX}_condenser` | 未使用 |
+
+
+### Grinder / 粉砕機
+|               | Registry Name              | Meta   |
+| ------------- | -------------------------- | ------ |
+| **オリジナル** | `clayium:{PREFIX}grinder`  | 未使用 |
+| **リメイク**   | `clayium:{PREFIX}_grinder` | 未使用 |
+
+Tooltips:  
+ |        | Shift Upped              | Shift Downed |
+ | ------ | ------------------------ | ------------ |
+ | Tier 1 | 高密度粘土鉱石を粉砕しよう | (同文)        |
+
+
+### Decomposer / 分解機
+|               | Registry Name                 | Meta   |
+| ------------- | ----------------------------- | ------ |
+| **オリジナル** | `clayium:{PREFIX}decomposer`  | 未使用 |
+| **リメイク**   | `clayium:{PREFIX}_decomposer` | 未使用 |
+
+
+***
+
+
+## Tier 3 ~
+### Energetic Clay Condenser / エネルギー粘土凝縮機
+|               | Registry Name                                                                              | Meta   |
+| ------------- | ------------------------------------------------------------------------------------------ | ------ |
+| **オリジナル** | Mk1: `clayium:energeticclaycondenser`<br>Mk2: `clayium:energeticclaycondensermk2`          | 未使用 |
+| **リメイク**   | Mk1: `clayium:energetic_clay_condenser_mk1`<br>Mk2: `clayium:energetic_clay_condenser_mk2` | 未使用 |
+
+Tooltips:  
+ |      | Shift Upped          | Shift Downed |
+ | ---- | -------------------- | ------------ |
+ | Mk 1 | 初めてのエネルギー粘土 | (同文)        |
+
+
+### Assembler / 組立機
+|               | Registry Name                | Meta   |
+| ------------- | ---------------------------- | ------ |
+| **オリジナル** | `clayium:{PREFIX}assembler`  | 未使用 |
+| **リメイク**   | `clayium:{PREFIX}_assembler` | 未使用 |
+
+Tooltips:  
+ | Shift Upped                     | Shift Downed |
+ | ------------------------------- | ------------ |
+ | 複雑なレシピにウンザリしたあなたへ | (同文)        |
+
+
+### Inscriber / 印刷機
+|               | Registry Name                | Meta   |
+| ------------- | ---------------------------- | ------ |
+| **オリジナル** | `clayium:{PREFIX}inscriber`  | 未使用 |
+| **リメイク**   | `clayium:{PREFIX}_inscriber` | 未使用 |
+
+
+### Centrifuge/ 遠心分離機
+|               | Registry Name                 | Meta   |
+| ------------- | ----------------------------- | ------ |
+| **オリジナル** | `clayium:{PREFIX}centrifuge`  | 未使用 |
+| **リメイク**   | `clayium:{PREFIX}_centrifuge` | 未使用 |
+
+Tooltips:  
+ | Shift Upped          | Shift Downed |
+ | -------------------- | ------------ |
+ | 全自動粘土工場を作ろう | (同文)        |
