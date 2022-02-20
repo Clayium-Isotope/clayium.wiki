@@ -34,9 +34,9 @@
 * Dense Clay [Cutting Machine][$CuttingMachine]
 * Dense Clay [Lathe][$Lathe]
 * Dense Clay [Cobblestone Generator][$CobblestoneGenerator]
-* Dense Clay Condenser
-* Dense Clay Grinder
-* Dense Clay Decomposer
+* Dense Clay [Condenser][$Condenser]
+* Dense Clay [Grinder][$Grinder]
+* Dense Clay [Decomposer][$Decomposer]
 * Dense Clay [Water Wheel][$WaterWheel]
 * Dense Clay [Machine Hull][$MachineHull]
 
@@ -45,20 +45,20 @@
 このTierのPrefix: `Simple` / `simple` / `簡易`
 
 このTierの機械:
-* Energetic Clay Condenser Mk I
+* [Energetic Clay Condenser][$EnergeticClayCondenser] Mk I
 * Simple [Bending Machine][$BendingMachine]
 * Simple [Wire Drawing Machine][$WireDrawingMachine]
 * Simple [Pipe Drawing Machine][$PipeDrawingMachine]
 * Simple [Cutting Machine][$CuttingMachine]
 * Simple [Lathe][$Lathe]
 * Simple [Cobblestone Generator][$CobblestoneGenerator]
-* Simple Condenser
-* Simple Grinder
-* Simple Decomposer
+* Simple [Condenser][$Condenser]
+* Simple [Grinder][$Grinder]
+* Simple [Decomposer][$Decomposer]
 * Simple [Milling Machine][$MillingMachine]
-* Simple Assembler
-* Simple Inscriber
-* Simple Centrifuge
+* Simple [Assembler][$Assembler]
+* Simple [Inscriber][$Inscriber]
+* Simple [Centrifuge][$Centrifuge]
 * Simple [Machine Hull][$MachineHull]
 
 
@@ -66,19 +66,19 @@
 このTierのPrefix: `Basic` / `basic` / `基本` or (なし)
 
 このTierの機械:
-* Energetic Clay Condenser Mk II
+* [Energetic Clay Condenser][$EnergeticClayCondenser] Mk II
 * Basic [Bending Machine][$BendingMachine]
 * Basic [Wire Drawing Machine][$WireDrawingMachine]
 * Basic [Pipe Drawing Machine][$PipeDrawingMachine]
 * Basic [Cutting Machine][$CuttingMachine]
 * Basic [Lathe][$Lathe]
 * Basic [Cobblestone Generator][$CobblestoneGenerator]
-* Basic Condenser
-* Basic Grinder
-* Basic Decomposer
+* Basic [Condenser][$Condenser]
+* Basic [Grinder][$Grinder]
+* Basic [Decomposer][$Decomposer]
 * Basic [Milling Machine][$MillingMachine]
-* Basic Assembler
-* Basic Inscriber
+* Basic [Assembler][$Assembler]
+* Basic [Inscriber][$Inscriber]
 * Basic Centrifuge
 * Basic Smelter
 * Basic Buffer
@@ -96,8 +96,8 @@
 このTierの機械:
 * Advanced [Bending Machine][$BendingMachine]
 * Advanced [Cobblestone Generator][$CobblestoneGenerator]
-* Advanced Condenser
-* Advanced Grinder
+* Advanced [Condenser][$Condenser]
+* Advanced [Grinder][$Grinder]
 * Advanced Centrifuge
 * Advanced Smelter
 * Advanced Buffer
@@ -123,8 +123,8 @@
 * AZ91D Alloy [Hull][$MachineHull]
 * Precision [Bending Machine][$BendingMachine]
 * Precision [Cobblestone Generator][$CobblestoneGenerator]
-* Precision Grinder
-* Precision Assembler
+* Precision [Grinder][$Grinder]
+* Precision [Assembler][$Assembler]
 * Precision Centrifuge
 * Precision Smelter
 * Precision Buffer
@@ -234,9 +234,9 @@
 このTierのPrefix: `Antimatter` / `antimatter` / `反物質`
 
 このTierの機械:
-* Antimatter Condenser
-* Antimatter Grinder
-* Antimatter Assembler
+* Antimatter [Condenser][$Condenser]
+* Antimatter [Grinder][$Grinder]
+* Antimatter [Assembler][$Assembler]
 * Antimatter Buffer
 * Antimatter Multitrack Buffer
 * Antimatter Interface
@@ -361,3 +361,10 @@
 [$Lathe]: https://github.com/t5ugu/clayium/wiki/Machine#lathe--旋盤
 [$CobblestoneGenerator]: https://github.com/t5ugu/clayium/wiki/Machine#cobblestone-generator--丸石製造機
 [$WaterWheel]: https://github.com/t5ugu/clayium/wiki/Machine#water-wheel--水車
+[$Condenser]: https://github.com/t5ugu/clayium/wiki/Machine#condenser--コンデンサー
+[$Grinder]: https://github.com/t5ugu/clayium/wiki/Machine#grinder--粉砕機
+[$Decomposer]: https://github.com/t5ugu/clayium/wiki/Machine#decomposer--分解機
+[$EnergeticClayCondenser]: https://github.com/t5ugu/clayium/wiki/Machine#energetic-clay-condenser--エネルギー粘土凝縮機
+[$Assembler]: https://github.com/t5ugu/clayium/wiki/Machine#assembler--組立機
+[$Inscriber]: https://github.com/t5ugu/clayium/wiki/Machine#inscriber--印刷機
+[$Centrifuge]: https://github.com/t5ugu/clayium/wiki/Machine#centrifuge--遠心分離機
