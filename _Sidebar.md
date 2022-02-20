@@ -7,4 +7,4 @@
 * [用語集](Words)
 * [コラム](Column)
 
-🚧 はWIP
+🚧 means WIP
