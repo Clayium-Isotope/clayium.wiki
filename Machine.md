@@ -3,6 +3,9 @@ Registry Nameの `{PREFIX}` は、[Tier](Tier)項の各「このTierのPrefix」
 **オリジナル**では、`tile.block{Unlocalized Name}.name`でTranslation Keyが、  
 **リメイク**では、`tile.{Unlocalized Name}.name`でTranslation Keyが取得できます。
 
+ブロックのモデルは、フルブロック状態では基本的に内側から、筐体→識別板→搬入出口。  
+パイプ状態は未定。
+
 ***
 
 ## Tier 0 ~
