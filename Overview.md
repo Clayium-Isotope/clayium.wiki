@@ -1,7 +1,7 @@
 * [Tier](Tier)
 * [Machine](Machine)
 * Item
-  * Misc
+  * [Misc](Misc)
   * Circuit
   * Tool
     * Piping / Make
