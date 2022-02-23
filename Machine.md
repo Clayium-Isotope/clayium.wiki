@@ -158,10 +158,10 @@ Tooltips:
 
 ## Tier 3 ~
 ### Energetic Clay Condenser / エネルギー粘土凝縮機
-|               | Registry Name                                                                              | Meta   |
-| ------------- | ------------------------------------------------------------------------------------------ | ------ |
-| **オリジナル** | Mk1: `clayium:energeticclaycondenser`<br>Mk2: `clayium:energeticclaycondensermk2`          | 未使用 |
-| **リメイク**   | Mk1: `clayium:energetic_clay_condenser_mk1`<br>Mk2: `clayium:energetic_clay_condenser_mk2` | 未使用 |
+|               | Registry Name                                                                     | Meta   |
+| ------------- | --------------------------------------------------------------------------------- | ------ |
+| **オリジナル** | Mk1: `clayium:energeticclaycondenser`<br>Mk2: `clayium:energeticclaycondensermk2` | 未使用 |
+| **リメイク**   | Mk1: `clayium:ec_condenser_mk1`<br>Mk2: `clayium:ec_condenser_mk2`                | 未使用 |
 
 Tooltips:  
  |      | Shift Upped          | Shift Downed |
